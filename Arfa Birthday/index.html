@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Arfa! 🎂</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="audio/background-music.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Music Toggle -->
+    <button id="musicToggle" class="music-btn">🎵</button>
+
+    <!-- SECTION 1: Welcome / Library Door -->
+    <<section id="welcome" class="section active">
+    <div class="library-door">
+        <div class="door-left"></div>
+        <div class="door-right"></div>
+        <div class="door-content">
+            <h1 class="welcome-text">December 2025...</h1>
+            <p class="sub-text">Ek kitaab khuli, aur ek dosti shuru hui</p>
+        </div>
+    </div>
+    <button class="enter-btn" onclick="enterLibrary()">Enter Our Story 📖</button>
+</section>
+
+    <!-- SECTION 2: The Day We Met -->
+    <section id="day-we-met" class="section">
+        <div class="container">
+            <div class="split-layout">
+                <div class="photo-side">
+                    <div class="polaroid">
+                        <img src="images/photo1.jpg" alt="The Day We Met" id="met-photo">
+                        <p class="caption">The Day Everything Changed</p>
+                    </div>
+                </div>
+                <div class="text-side">
+                    <h2>The Day We Met</h2>
+                    <div class="typewriter-text" id="typewriter"></div>
+                </div>
+            </div>
+            <button class="next-btn" onclick="showSection('memory-lane')">Next Chapter →</button>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Memory Lane (7 Photos) -->
+    <section id="memory-lane" class="section">
+        <div class="container">
+            <h2>Cutest buddy Ever</h2>
+            <div class="photo-gallery">
+                <div class="polaroid" onclick="flipCard(this)">
+                    <div class="front">
+                        <img src="images/photo2.jpg" alt="Memory 1">
+                        <p>caring</p>
+                    </div>
+                    <div class="back">
+                        <p>"Pehli baar library mein... shayad kitaabon ne hi hamara introduction karwaya"</p>
+                    </div>
+                </div>
+                <div class="polaroid" onclick="flipCard(this)">
+                    <div class="front">
+                        <img src="images/photo3.jpg" alt="Memory 2">
+                        <p>Loveable</p>
+                    </div>
+                    <div class="back">
+                        <p>"Tumhare saath padhna... aur tumhare bina sab kuch adhura lagna"</p>
+                    </div>
+                </div>
+                <div class="polaroid" onclick="flipCard(this)">
+                    <div class="front">
+                        <img src="images/photo4.jpg" alt="Memory 3">
+                        <p>Caring</p>
+                    </div>
+                    <div class="back">
+                        <p>"Chai ke saath tumhari baatein... best combination ever"</p>
+                    </div>
+                </div>
+                <div class="polaroid" onclick="flipCard(this)">
+                    <div class="front">
+                        <img src="images/photo5.jpg" alt="Memory 4">
+                        <p>Supportive</p>
+                    </div>
+                    <div class="back">
+                        <p>"Jo bhi kiya, jahan bhi gaye... tumhari hassi sabse yaadgaar thi"</p>
+                    </div>
+                </div>
+                <div class="polaroid" onclick="flipCard(this)">
+                    <div class="front">
+                        <img src="images/photo6.jpg" alt="Memory 5">
+                        <p>Fun-loving</p>
+                    </div>
+                    <div class="back">
+                        <p>"Raat ke 2 baje bhi... tumse baat karna best therapy thi"</p>
+                    </div>
+                </div>
+                <div class="polaroid" onclick="flipCard(this)">
+                    <div class="front">
+                        <img src="images/photo7.jpg" alt="Memory 6">
+                        <p>Special</p>
+                    </div>
+                    <div class="back">
+                        <p>"Har pal special tha... kyunki tum thi"</p>
+                    </div>
+                </div>
+            </div>
+            <button class="next-btn" onclick="showSection('reasons')">Continue →</button>
+        </div>
+    </section>
+
+    <!-- SECTION 4: 7 Reasons Why Arfa is Special -->
+    <section id="reasons" class="section">
+        <div class="container">
+            <h2>7 Reasons Why You're My Bestest Friend</h2>
+            <div class="reasons-grid">
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="front">
+                        <span class="number">01</span>
+                        <span class="icon">📚</span>
+                        <p>Click to reveal</p>
+                    </div>
+                    <div class="back">
+                        <p>"Tum meri favorite book ki tarah ho - jitna padhta hoon, utna aur jaanna chahta hoon"</p>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="front">
+                        <span class="number">02</span>
+                        <span class="icon">☕</span>
+                        <p>Click to reveal</p>
+                    </div>
+                    <div class="back">
+                        <p>"Tumhari baatein chai ki tarah hain - garam, sweet, aur din bana deti hain"</p>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="front">
+                        <span class="number">03</span>
+                        <span class="icon">🌟</span>
+                        <p>Click to reveal</p>
+                    </div>
+                    <div class="back">
+                        <p>"Jab bhi down hota hoon, tum meri sunshine ban jati ho"</p>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="front">
+                        <span class="number">04</span>
+                        <span class="icon">🤝</span>
+                        <p>Click to reveal</p>
+                    </div>
+                    <div class="back">
+                        <p>"Bina judge kiye sunna... yeh quality sirf best friends mein hoti hai"</p>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="front">
+                        <span class="number">05</span>
+                        <span class="icon">😂</span>
+                        <p>Click to reveal</p>
+                    </div>
+                    <div class="back">
+                        <p>"Tumhari hassi... meri favorite sound hai is duniya mein"</p>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="front">
+                        <span class="number">06</span>
+                        <span class="icon">🎯</span>
+                        <p>Click to reveal</p>
+                    </div>
+                    <div class="back">
+                        <p>"Tumhari determination mujhe inspire karti hai har roz"</p>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="front">
+                        <span class="number">07</span>
+                        <span class="icon">❤️</span>
+                        <p>Click to reveal</p>
+                    </div>
+                    <div class="back">
+                        <p>"Sirf ek reason nahi... tum poori 1000 reasons ho meri khushi ki"</p>
+                    </div>
+                </div>
+            </div>
+            <button class="next-btn" onclick="showSection('timeline')">Next →</button>
+        </div>
+    </section>
+
+    <!-- SECTION 5: Timeline -->
+    <section id="timeline" class="section">
+        <div class="container">
+            <h2>Our Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">Dec 2025</div>
+                    <div class="timeline-content">
+                        <h3>The Day We Met</h3>
+                        <p>Library mein pehli nazar...</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Early 2026</div>
+                    <div class="timeline-content">
+                        <h3>Best Friends</h3>
+                        <p>From strangers to inseparable</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Every Day</div>
+                    <div class="timeline-content">
+                        <h3>Making Memories</h3>
+                        <p>Ek aur chapter, ek aur story...</p>
+                    </div>
+                </div>
+                <div class="timeline-item highlight">
+                    <div class="timeline-date">Today</div>
+                    <div class="timeline-content">
+                        <h3>Your Special Day</h3>
+                        <p>Happy Birthday Arfa! 🎉</p>
+                    </div>
+                </div>
+            </div>
+            <button class="next-btn" onclick="showSection('birthday-message')">Continue →</button>
+        </div>
+    </section>
+
+    <!-- SECTION 6: Birthday Message -->
+    <section id="birthday-message" class="section">
+        <div class="container">
+            <div class="message-box">
+                <h2>Happy Birthday Arfa! 🎂</h2>
+                <div class="floating-hearts" id="hearts-container"></div>
+                <p class="main-message">
+                    "Arfa, tum meri life ki sabse khoobsurat chapter ho... 
+                    aur yeh story kabhi khatam nahi hogi. 
+                    Thank you for being my bestest friend, my library buddy, 
+                    my 2 AM conversation partner, and my forever person. 
+                    Is saal aur bohot saari memories banayenge! 💛"
+                </p>
+                <div class="signature">- Your Best Friend</div>
+            </div>
+            <button class="next-btn" onclick="showSection('cake')">Final Surprise →</button>
+        </div>
+    </section>
+
+    <!-- SECTION 7: Virtual Cake -->
+    <section id="cake" class="section">
+        <div class="container">
+            <h2>Make a Wish! 🕯️</h2>
+            <div class="cake-container">
+                <div class="cake">
+                    <div class="cake-base"></div>
+                    <div class="cake-middle"></div>
+                    <div class="cake-top"></div>
+                    <div class="candle" id="candle" onclick="blowCandle()">
+                        <div class="flame" id="flame"></div>
+                    </div>
+                </div>
+                <p class="cake-text">Click the candle to make a wish!</p>
+                <div id="wish-message" class="hidden">
+                    <p>✨ Meri wish toh already poori ho gayi - tum meri best friend ho! ✨</p>
+                    <button class="restart-btn" onclick="location.reload()">Read Again ↺</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
